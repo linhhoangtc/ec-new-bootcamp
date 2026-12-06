@@ -1,0 +1,163 @@
+{
+  "key": "day5",
+  "title": "Kiểm tra nhanh – Ngày 5: Xử lí từ chối & Tốt nghiệp",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "d5-q1",
+      "prompt": "Top 5 phản đối của TeenCare trong bootcamp là gì?",
+      "options": [
+        "Bận, giá cao, hỏi con, không tin online, sao có số chị",
+        "Hỏi con, hỏi chồng/vợ, bận, giá cao, gửi Zalo",
+        "Giá cao, suy nghĩ thêm, bận, không đăng ký gì, hỏi chồng",
+        "Hỏi con, hỏi chồng/vợ, để chị suy nghĩ thêm, chị thấy giá cao, chị sợ học online không hiệu quả"
+      ],
+      "answer": 3,
+      "explanation": "Bài 09:00: tài liệu liệt kê 5 \"Từ chối chính\" là hỏi con, hỏi chồng/vợ, suy nghĩ thêm, giá cao, sợ online; \"chị đang bận\" đã học ở ngày 4 và không nằm trong top 5.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q2",
+      "prompt": "Mẹ nhắc \"để chị hỏi con\" lần đầu, nói bâng quơ. Bước 0 yêu cầu EC làm gì?",
+      "options": [
+        "Ghi nhận rồi chuyển hướng, chốt tiếp; chỉ xử lí khi phụ huynh nhắc lại phản đối lần hai",
+        "Xử lí ngay bằng câu giả định",
+        "Đồng ý gửi Zalo để mẹ hỏi con",
+        "Chuyển sang L4.2 fallback"
+      ],
+      "answer": 0,
+      "explanation": "Bài 09:00, Bước 0 (Lọc): \"ghi nhận rồi chuyển hướng, chưa xử lí vội, cứ chốt tiếp cho tới khi khách hàng nhắc lại một lần nữa\"; phản đối thứ hai thường là phản đối thật.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q3",
+      "prompt": "Câu cô lập phản đối về giá theo tài liệu là gì?",
+      "options": [
+        "\"Giá này đã là ưu đãi rồi mẹ ạ, không giảm được nữa\"",
+        "\"Mẹ muốn cô chia nhỏ thanh toán không ạ?\"",
+        "\"Ngoài việc chị đang lăn tăn về chi phí, còn điều gì khác khiến chị chưa yên tâm không ạ?\"",
+        "\"Vậy mẹ định bao giờ mới có tiền ạ?\""
+      ],
+      "answer": 2,
+      "explanation": "Bài 09:00, bước Cô lập: \"Ngoài việc chị đang lăn tăn về chi phí, còn điều gì khác khiến chị chưa yên tâm không ạ?\"; cuộc mất thường do bỏ bước cô lập.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q4",
+      "prompt": "Mẹ nhắc lại \"Để chị hỏi con nhé\". Câu chốt chung đầu tiên trong objection map là gì?",
+      "options": [
+        "Lý do: \"Thấy mẹ nghiêm túc và cẩn thận như vậy cô cũng yên tâm hơn\"",
+        "Giả định: \"Ok tức là con mà sẵn sàng là hôm nay mình sẽ đăng kí cho con tham gia luôn đúng không?\"",
+        "Thang 1–10: \"Mẹ đang ở mức mấy để cho con bắt đầu?\"",
+        "Best case/worst case về hoàn tiền"
+      ],
+      "answer": 1,
+      "explanation": "Objection map hàng 1: dùng câu chốt 2 Giả định trước, rồi 1 Lý do, rồi 3 Lùi lại; tài liệu nói mẹ \"hỏi con\" thường vì \"mình còn lấn cấn điều gì đó ở phía mình\".",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q5",
+      "prompt": "Mẹ nói \"Để chị hỏi anh nhà nhé\". Sau câu đồng cảm, câu cô lập đúng là gì?",
+      "options": [
+        "\"Như vậy là mẹ đã muốn đăng kí cho con rồi nhưng mình hỏi lại ý chồng cho chắc thôi, hay là bản thân mình còn phân vân gì ạ?\"",
+        "\"Anh nhà có hay quan tâm chuyện học của con không ạ?\"",
+        "\"Vậy cô gửi Zalo để mẹ chuyển cho anh xem nhé\"",
+        "\"Mẹ cứ quyết đi, bố thường không phản đối đâu ạ\""
+      ],
+      "answer": 0,
+      "explanation": "Bài 09:00, phản đối 2: sau \"Nghe có vẻ hai vợ chồng có mối quan hệ rất tốt\" là câu cô lập này, rồi trả lời 3 thứ bố quan tâm: hiệu quả, uy tín/an toàn thanh toán, giá.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q6",
+      "prompt": "Theo tài liệu, \"Để chị suy nghĩ thêm\" thường là 1 trong 2 trường hợp nào?",
+      "options": [
+        "Mẹ cần hỏi chồng; hoặc mẹ cần hỏi con",
+        "Mẹ thiếu tiền; hoặc mẹ không tin online",
+        "Mẹ bận; hoặc mẹ chưa nghe hết chương trình",
+        "Mẹ không quan tâm đến TeenCare; hoặc quan tâm, muốn đăng kí nhưng còn băn khoăn khác"
+      ],
+      "answer": 3,
+      "explanation": "Bài 09:00, phản đối 3: \"1 là mẹ không quan tâm đến TeenCare này, 2 là mình quan tâm và muốn đăng kí cho con nhưng không chắc chắn vì còn những băn khoăn khác\".",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q7",
+      "prompt": "Mẹ nói \"Chị thấy giá cao\". EC có được giảm giá không, và hỏi lại câu gì?",
+      "options": [
+        "Được giảm 10% nếu mẹ chốt ngay hôm nay",
+        "Không; \"giữ nguyên giá, không bao giờ đột ngột giảm giá\"; hỏi lại \"Tức là mình đang thấy giá cao quá hay rẻ quá hay sao ạ?\"",
+        "Được, nhưng chỉ khi mẹ hỏi lần thứ hai",
+        "Không; nói \"không đắt đâu ạ\" rồi giải thích"
+      ],
+      "answer": 1,
+      "explanation": "Bài 09:00, phản đối 4: hỏi lại nguyên văn, \"(giữ nguyên giá, không bao giờ đột ngột giảm giá)\"; cãi \"không đắt đâu ạ\" là lỗi thường gặp.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q8",
+      "prompt": "Mẹ sợ học online không hiệu quả. Theo tài liệu, nỗi lo thật là 1 trong 3 điều nào?",
+      "options": [
+        "Mạng yếu, thiết bị kém, không có phòng riêng",
+        "Giá cao, lịch học không hợp, giáo viên nước ngoài",
+        "Con không tập trung được; thầy cô không kèm sát; con không được tương tác",
+        "Con lười, con nghiện game, con không nghe lời"
+      ],
+      "answer": 2,
+      "explanation": "Objection map hàng 5: \"(1) con không tập trung được, (2) học online thì thầy cô không kèm được con sát, hoặc (3) con không được tương tác\"; hỏi \"mẹ từng cho con học online chưa?\" rồi cô lập.",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q9",
+      "prompt": "Câu chốt best case/worst case (hoàn tiền 100%) được dùng khi nào?",
+      "options": [
+        "Chỉ khi điều khoản hoàn tiền trong hợp đồng đã được xác nhận",
+        "Bất cứ khi nào mẹ chê giá",
+        "Khi bố là người quyết định",
+        "Khi mẹ đã nói \"đúng\" ở phần tóm tắt"
+      ],
+      "answer": 0,
+      "explanation": "Trainer chuẩn bị Ngày 5: câu \"học trên 90% khoá học mà không hiệu quả thì... hoàn tiền lại 100%\" cần kiểm tra; \"Câu chốt 5 chỉ dùng khi điều khoản này được xác nhận\".",
+      "ref": "Trainer chuẩn bị"
+    },
+    {
+      "id": "d5-q10",
+      "prompt": "Đã chạy hết các câu chốt sau 2 vòng mà mẹ vẫn chưa chốt. EC kết thúc cuộc gọi thế nào?",
+      "options": [
+        "Nói \"mẹ cứ suy nghĩ thoải mái ạ\" và cúp máy",
+        "Gửi Zalo và chờ mẹ liên hệ lại",
+        "Giảm giá lần cuối để chốt",
+        "L4.2 fallback (\"Vâng ok, cô cũng muốn mẹ tự tin với quyết định của mình\") và hẹn giờ gọi lại cụ thể ngay trên cuộc gọi"
+      ],
+      "answer": 3,
+      "explanation": "Bài 09:00 (Không chốt được sau 2 vòng): L4.2 fallback với giá và hạn theo bảng hiện hành, kết bằng giờ cụ thể (BAMFAM): \"tối nay 8h cô gọi điện lại thì mẹ đã sắp xếp được...\".",
+      "ref": "09:00 – Xử lí từ chối"
+    },
+    {
+      "id": "d5-q11",
+      "prompt": "Học viên có được kể chuyện \"mẹ tên là Hoa con là Việt Bách\" hoặc \"cách đây 2 tuần cô xin được cho 1 mẹ\" không?",
+      "options": [
+        "Được, vì các câu này có trong tài liệu Xử lí từ chối",
+        "Chỉ khi đó là ca thật của chính mình và phụ huynh đã đồng ý cho kể",
+        "Được, nhưng phải đổi tên nhân vật",
+        "Không bao giờ được kể chuyện khách hàng"
+      ],
+      "answer": 1,
+      "explanation": "Trainer chuẩn bị Ngày 5: câu chuyện khách hàng \"Chỉ dùng nếu là ca thật và phụ huynh đã đồng ý\"; \"cách đây 2 tuần\" chỉ kể nếu là việc thật của chính mình.",
+      "ref": "Trainer chuẩn bị"
+    },
+    {
+      "id": "d5-q12",
+      "prompt": "Điều kiện tốt nghiệp và hệ quả khi trượt là gì?",
+      "options": [
+        "Đạt 7/9 dòng; trượt thì thi lại ngay ngày hôm sau",
+        "Đạt 9/9 dòng; trượt thì offboard ngay",
+        "Đạt cả 9 dòng; gây hiểu lầm cho phụ huynh là trượt ngay; trượt thì học lại ngày 4–5, thi lại ngày 8",
+        "Chấm điểm trung bình, từ 8/10 là đạt"
+      ],
+      "answer": 2,
+      "explanation": "Mục tiêu cuối ngày và 17:00 – Kết quả 1:1: \"Đạt cả 9 dòng: nhận lead mới từ ngày 6. Trượt dòng nào: học lại ngày 4–5, thi lại ngày 8\"; gây hiểu lầm cho phụ huynh là trượt ngay.",
+      "ref": "17:00 – Kết quả 1:1"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "key": "day3",
+  "title": "Kiểm tra nhanh – Ngày 3: Pitch & chốt + gọi thật lần đầu",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "d3-q1",
+      "prompt": "Theo blueprint, công thức cho mỗi vấn đề trong pitch có thứ tự đúng là gì?",
+      "options": [
+        "Giải pháp → báo giá → hỏi \"mẹ thấy sao ạ?\"",
+        "Ai thực hiện → vấn đề → giải pháp → chốt",
+        "Nêu vấn đề của chính mẹ → giải pháp → ai thực hiện (nâng tầm mentor) → hỏi \"Mẹ thấy như vậy có giúp được cho con không?\"",
+        "Nêu vấn đề → báo giá → giải pháp → xin cam kết"
+      ],
+      "answer": 2,
+      "explanation": "Bài 1 (Khung): blueprint gói pitch thành vấn đề của chính mẹ → giải pháp → ai thực hiện → hỏi \"Mẹ thấy như vậy có giúp được cho con không?\", lặp lại cho mỗi vấn đề.",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q2",
+      "prompt": "Vì sao không được lướt nhanh khối 1 (định vị TeenCare: \"Đầu tiên là về bên cô thì tập đoàn giáo dục TeenCare...\")?",
+      "options": [
+        "Vì khối này \"neo khung\" ở tầm cao, tăng giá trị cảm nhận; file hướng dẫn coi đây là phần quan trọng bậc nhất",
+        "Vì đây là phần dài nhất của kịch bản",
+        "Vì phụ huynh thường hỏi về công ty trước khi nghe chương trình",
+        "Vì khối này chứa thông tin giá"
+      ],
+      "answer": 0,
+      "explanation": "Bài 1 (Lỗi thường gặp): lướt nhanh khối 1 vì nghĩ chỉ là giới thiệu công ty là lỗi; khối này \"neo khung\" ở tầm cao và phải nói chậm, tự hào.",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q3",
+      "prompt": "Ở khối 2 (vấn đề tuổi dậy thì), câu nào dùng lại lời mẹ đã kể trong discovery?",
+      "options": [
+        "\"Mỗi bạn một kiểu nhưng thường thì sau khi học mình sẽ thấy là con tự tin hơn\"",
+        "\"như mẹ cũng vừa chia sẻ là nhiều lúc mẹ phải nhường phải nhịn con đấy\"",
+        "\"Ở thời điểm này mình đầu tư TeenCare cho con như này là rất hợp lý\"",
+        "\"Cô cũng báo mẹ luôn về chi phí nha\""
+      ],
+      "answer": 1,
+      "explanation": "Bài 1, khối 2: gắn với câu \"nhường con\" mẹ đã trả lời ở discovery bằng câu \"như mẹ cũng vừa chia sẻ là nhiều lúc mẹ phải nhường phải nhịn con đấy\".",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q4",
+      "prompt": "Khi nói về kết quả của chương trình, điều gì tuyệt đối không được hứa?",
+      "options": [
+        "Rằng con sẽ được test WCA trước khi nhập học",
+        "Rằng mẹ và con có buổi coaching 1:1 mỗi tháng",
+        "Rằng lịch học sắp xếp theo lịch cá nhân của con và mẹ",
+        "Rằng con chắc chắn sẽ thay đổi"
+      ],
+      "answer": 3,
+      "explanation": "Bài 1 (Lỗi thường gặp) trích file hướng dẫn: \"Sales KHÔNG được hứa hẹn/khẳng định rằng con chắc chắn sẽ thay đổi\"; giữ nguyên văn \"Mỗi bạn một kiểu nhưng thường thì…\".",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q5",
+      "prompt": "Hai câu xác nhận bắt buộc hỏi TRƯỚC khi báo giá là gì?",
+      "options": [
+        "\"...mẹ đã nắm được cho Y rồi đúng không?\" và \"Chương trình và cách tiếp cận như vậy, mẹ đã thấy phù hợp chưa?\"",
+        "\"Mẹ còn câu hỏi gì không?\" và \"Mẹ muốn đăng ký gói nào?\"",
+        "\"Mẹ đã nắm được chưa?\" và \"Mẹ có sẵn tiền chưa?\"",
+        "\"Mẹ thấy giá hợp lý không?\" và \"Mẹ chuyển khoản hay COD?\""
+      ],
+      "answer": 0,
+      "explanation": "Bài 1, khối 11 và 12: Xác nhận 1 \"mẹ đã nắm được cho Y rồi đúng không?\" và Xác nhận 2 \"Chương trình và cách tiếp cận như vậy, mẹ đã thấy phù hợp chưa?\" rồi mới sang báo giá.",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q6",
+      "prompt": "Đoạn quy trình nhập học (test WCA, cô Hana, hộp quà) xử lý trước lời từ chối nào?",
+      "options": [
+        "\"Chị thấy giá cao\"",
+        "\"Để chị hỏi anh nhà\"",
+        "\"Để mẹ hỏi xem con có thích không đã\"",
+        "\"Chị sợ học online không hiệu quả\""
+      ],
+      "answer": 2,
+      "explanation": "Bài 1, khối 10: quy trình nhập học tạo hình dung \"mọi thứ đã sẵn sàng\" và xử lý trước câu \"để mẹ hỏi xem con có thích không đã\".",
+      "ref": "1. Bản đồ pitch"
+    },
+    {
+      "id": "d3-q7",
+      "prompt": "Sau khi hỏi \"mình đăng ký cho con gói toàn diện hay gói cao cấp để thầy cô hỗ trợ?\", EC làm gì?",
+      "options": [
+        "Giải thích thêm về quyền lợi để mẹ dễ chọn",
+        "Im lặng cho tới khi phụ huynh trả lời; không tự giảm giá, không giải thích thêm",
+        "Nói \"nhưng mà mẹ yên tâm, cũng rẻ thôi ạ\"",
+        "Hỏi tiếp \"mẹ thấy sao ạ?\" sau 2 giây"
+      ],
+      "answer": 1,
+      "explanation": "Bài 3: nói giá xong thì im lặng, \"ai nói trước người đó nhượng bộ\"; lấp khoảng lặng bằng \"nhưng mà mẹ yên tâm, cũng rẻ thôi ạ\" là lỗi phải làm lại.",
+      "ref": "3. Drill báo giá"
+    },
+    {
+      "id": "d3-q8",
+      "prompt": "Phụ huynh nói \"Toàn diện em ạ\". Thứ tự các bước tiếp theo đúng là gì?",
+      "options": [
+        "Xin cam kết → báo giá lại → lấy hồ sơ",
+        "Upsell 1 năm → báo giá → lấy hồ sơ",
+        "Gửi Zalo → chờ mẹ chuyển khoản → lấy hồ sơ",
+        "Lấy thông tin hồ sơ (nói mạnh) → upsell 1 năm → thanh toán → xin cam kết \"Mẹ làm được không ạ?\""
+      ],
+      "answer": 3,
+      "explanation": "Bài 3 (Tóm tắt): có yes thì lấy hồ sơ, rồi upsell \"đăng kí 1 năm cho con luôn không hay mình đăng kí 3 tháng trước ạ?\", rồi xin cam kết; quên upsell sau hồ sơ là lỗi thường gặp.",
+      "ref": "3. Drill báo giá"
+    },
+    {
+      "id": "d3-q9",
+      "prompt": "Khi nào được dùng câu chốt L4.2 dự phòng, và câu đó phải có gì?",
+      "options": [
+        "Sau 2 vòng xử lý từ chối với lý do khác giá; có hạn 24h với giờ cụ thể, add Zalo, gửi bài báo/giải thưởng và video/hình ảnh chương trình",
+        "Ngay khi nghe lời từ chối đầu tiên; chỉ cần hứa gửi Zalo",
+        "Khi mẹ chê giá; kèm giảm giá thêm",
+        "Cuối mọi cuộc gọi; nói \"mẹ cứ suy nghĩ thoải mái ạ\""
+      ],
+      "answer": 0,
+      "explanation": "Bài 4: kịch bản chỉ dùng câu L4.2 sau khi đã xử lý từ chối 2 vòng; câu phải nêu hạn \"x giờ ngày mai\" cụ thể và liệt kê đủ 2 loại tài liệu gửi qua Zalo.",
+      "ref": "4. Câu chốt L4.2"
+    },
+    {
+      "id": "d3-q10",
+      "prompt": "Chiều ngày 3, lead cũ nói \"chị không có nhu cầu nữa\". Ghi CRM thế nào?",
+      "options": [
+        "Giữ L3.1, ghi \"không quan tâm\"",
+        "L5.2, ghi \"từ chối sau tư vấn\"",
+        "L5.1, ghi lý do thật gần nguyên văn lời phụ huynh, log trong 10 phút",
+        "Đóng Lost ngay, không cần ghi chú"
+      ],
+      "answer": 2,
+      "explanation": "Bảng stage bài 5: không có nhu cầu là L5.1 với lý do thật gần nguyên văn, không ghi chung chung \"không quan tâm\"; mọi cuộc gọi log trong 10 phút.",
+      "ref": "5. Gọi lead cũ (L3)"
+    },
+    {
+      "id": "d3-q11",
+      "prompt": "Vì sao không dùng câu \"đến bây giờ cô mới liên hệ được với mẹ do phụ huynh đang đăng kí hơi đông\" với lead cũ?",
+      "options": [
+        "Vì câu này quá dài cho lead cũ",
+        "Vì lead cũ không nhớ TeenCare",
+        "Vì trainer chưa duyệt câu này",
+        "Vì không đúng sự thật với người đã đăng ký vài tuần trước; phải dùng câu mở đầu lead cũ"
+      ],
+      "answer": 3,
+      "explanation": "Bài 5 (Khung): câu mở đầu gốc \"không trung thực với lead đã đăng ký vài tuần trước\", nên phải chỉnh thành \"Hôm trước bên cô gọi mà chưa kết nối được với mẹ...\".",
+      "ref": "5. Gọi lead cũ (L3)"
+    },
+    {
+      "id": "d3-q12",
+      "prompt": "Chiều ngày 3 trong vai setter, phụ huynh hào hứng và hỏi giá. EC làm gì?",
+      "options": [
+        "Báo giá ngay vì mẹ đã có nhu cầu rõ",
+        "Không báo giá; hẹn trao đổi học phí đầy đủ trong cuộc hẹn lúc [giờ]; đặt lịch với EC senior, ghi L4.1",
+        "Pitch đầy đủ rồi chốt luôn trong cuộc gọi",
+        "Gửi bảng giá qua Zalo và kết thúc"
+      ],
+      "answer": 1,
+      "explanation": "Bài 5: chiều nay \"không báo giá, không chốt\"; thấy mẹ hào hứng mà tự pitch và báo giá là lỗi; dừng ở bước đặt lịch với EC senior, ghi L4.1 kèm lịch hẹn.",
+      "ref": "5. Gọi lead cũ (L3)"
+    }
+  ]
+}

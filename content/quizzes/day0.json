@@ -1,0 +1,202 @@
+{
+  "key": "day0",
+  "title": "Quiz đầu vào – Ngày 0",
+  "passPercent": 85,
+  "questions": [
+    {
+      "id": "d0-q1",
+      "prompt": "Theo Playbook, mỗi cuộc gọi của EC có mục tiêu biến 3 điều gì thành 3 điều gì?",
+      "options": [
+        "Tính năng thành lợi ích; giá thành giá trị; từ chối thành đồng ý",
+        "Lo lắng thành hành động cụ thể; mơ hồ thành rõ ràng; do dự thành \"Đăng ký ngay cho con chị em ơi!\"",
+        "Lead mới thành L4.2; L4.2 thành L7.1; L7.1 thành L8.2",
+        "Câu hỏi thành câu trả lời; nghi ngờ thành niềm tin; người lạ thành người quen"
+      ],
+      "answer": 1,
+      "explanation": "Bài 0.2 trích Playbook: cuộc gọi biến lo lắng của phụ huynh thành hành động cụ thể, mơ hồ thành rõ ràng, do dự thành \"Đăng ký ngay cho con chị em ơi!\".",
+      "ref": "0.2"
+    },
+    {
+      "id": "d0-q2",
+      "prompt": "Câu nào dưới đây KHÔNG phải là một trong 7 nguyên tắc \"Winning by love\"?",
+      "options": [
+        "Đừng bán sản phẩm, hãy vẽ giấc mơ",
+        "Cảm xúc trước, lý trí sau",
+        "Khách hàng luôn đúng, hãy để phụ huynh dẫn dắt cuộc gọi",
+        "Chiến thắng là chiến thắng của cả đội"
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tắc 4 trong bài 0.2 là \"Là người dẫn dắt cuộc gọi\": EC dẫn đường, không để phụ huynh dẫn; ba câu còn lại đều nằm trong 7 nguyên tắc.",
+      "ref": "0.2"
+    },
+    {
+      "id": "d0-q3",
+      "prompt": "Theo chân dung \"Mẹ TeenCare\", người quyết định chính là ai và con ở độ tuổi nào?",
+      "options": [
+        "Người mẹ 30–45 tuổi, có 1–2 con 8–16 tuổi",
+        "Người bố 35–50 tuổi, có con 10–18 tuổi",
+        "Người mẹ 25–35 tuổi, có con 5–10 tuổi",
+        "Ông bà ở nhà trông cháu 8–16 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Bài 0.4: người quyết định chính là mẹ 30–45 tuổi, làm văn phòng, chủ shop, giáo viên hoặc kinh doanh nhỏ, có 1–2 con 8–16 tuổi.",
+      "ref": "0.4"
+    },
+    {
+      "id": "d0-q4",
+      "prompt": "Mỗi cuộc gọi giúp phụ huynh tự trả lời 3 câu hỏi nào trước khi quyết định?",
+      "options": [
+        "What, How, When",
+        "Why pay, Why online, Why today",
+        "Why change, Why cheap, Why now",
+        "Why change, Why us, Why now"
+      ],
+      "answer": 3,
+      "explanation": "Bài 0.4 nêu 3 câu hỏi: Why change (tại sao cần thay đổi), Why us (tại sao chọn TeenCare), Why now (tại sao là hôm nay).",
+      "ref": "0.4"
+    },
+    {
+      "id": "d0-q5",
+      "prompt": "Theo bảng tính năng → giá trị thực sự, Lớp Mentor 1:1 hàng tháng bán cho phụ huynh điều gì?",
+      "options": [
+        "Tạo kỷ luật, nề nếp, năng lượng",
+        "Một người mà con thật sự lắng nghe, và giúp con trưởng thành",
+        "Trí tuệ, trí nhớ, hồ sơ phát triển lâu dài của gia đình",
+        "Không đơn độc nữa"
+      ],
+      "answer": 1,
+      "explanation": "Bảng trong bài 0.3 ghi giá trị của Lớp Mentor 1:1 là \"Một người mà con thật sự lắng nghe, và giúp con trưởng thành\"; các dòng khác thuộc buổi thể dục, TeenCare AI và hỗ trợ phụ huynh.",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q6",
+      "prompt": "Theo kịch bản, bài test WCA dùng để làm gì?",
+      "options": [
+        "Đo trí thông minh cảm xúc, năng lực vượt khó và sức khỏe để xếp lớp và đưa lộ trình cá nhân hóa cho con",
+        "Kiểm tra điểm các môn văn hóa để xếp lớp theo học lực",
+        "Đánh giá khả năng tài chính của gia đình để tư vấn gói phù hợp",
+        "Chấm thái độ của phụ huynh trước khi nhận con vào học"
+      ],
+      "answer": 0,
+      "explanation": "Câu 6 phần kiểm tra Ngày 0: WCA đo trí thông minh cảm xúc, năng lực vượt khó và sức khỏe để xếp lớp và cá nhân hóa lộ trình; giá trị thực sự là \"Cuối cùng cũng có người hiểu con mình\".",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q7",
+      "prompt": "Theo kịch bản hiện hành, mỗi tuần con học mấy buổi và mỗi tháng có thêm gì?",
+      "options": [
+        "3 buổi/tuần, không có buổi coaching riêng",
+        "1 buổi/tuần và 2 buổi coaching 1:1 mỗi tháng",
+        "2 buổi/tuần (1 tâm lý và kỹ năng sống, 1 thể chất) và 1 buổi coaching 1:1 mỗi tháng cho con và mẹ",
+        "2 buổi/tuần, coaching 1:1 chỉ dành cho con, không có mẹ"
+      ],
+      "answer": 2,
+      "explanation": "Bài 0.3 mô tả theo kịch bản: 2 buổi/tuần gồm 1 buổi tâm lý và kỹ năng sống, 1 buổi thể chất, nhóm 5–10 bạn, cộng 1 buổi coaching 1:1 mỗi tháng cho cả con và mẹ.",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q8",
+      "prompt": "TeenCare có những gói thời hạn nào và hai cách thanh toán nào?",
+      "options": [
+        "1, 3, 6 tháng; chỉ chuyển khoản",
+        "3, 6, 12 tháng; chỉ thanh toán qua app",
+        "6 và 12 tháng; COD hoặc thẻ tín dụng",
+        "3, 6, 12 tháng; COD hoặc chuyển khoản"
+      ],
+      "answer": 3,
+      "explanation": "Bài 0.3: các gói 3 tháng, 6 tháng, 12 tháng; thanh toán COD hoặc chuyển khoản.",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q9",
+      "prompt": "Theo kịch bản, Hộp quà nhập học giúp mẹ điều gì khi giới thiệu chương trình cho con?",
+      "options": [
+        "Mẹ không mất công tự giới thiệu khóa học với con, chỉ cần nhẹ nhàng tặng quà; con đọc thư thầy cô và tự hào hứng tham gia",
+        "Mẹ được giảm học phí khi nhận hộp quà",
+        "Mẹ dùng hộp quà làm phần thưởng khi con đạt điểm cao",
+        "Mẹ không cần thanh toán gì vì hộp quà được tặng miễn phí"
+      ],
+      "answer": 0,
+      "explanation": "Bài 0.3 trích kịch bản: \"mẹ không mất công phải tự giới thiệu khoá học với con, mà mình nhẹ nhàng tặng quà cho con thôi\"; hộp quà tạo cảm giác đặc biệt và hứng thú cho con.",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q10",
+      "prompt": "Thứ tự đúng của hành trình khách hàng theo Module 1 là gì?",
+      "options": [
+        "EC gọi tư vấn → phụ huynh để lại thông tin → CS-CD đón vào lớp → kho vận gửi Hộp quà",
+        "Để lại thông tin trên landing page → EC gọi tư vấn → lên đơn trên Nhanh.vn → kho vận gửi Hộp quà, thu COD → CS-CD đón vào lớp",
+        "Để lại thông tin → kho vận gửi Hộp quà → EC gọi tư vấn → lên đơn → vào lớp",
+        "EC lên đơn trên Nhanh.vn → EC gọi tư vấn → CS-CD đón vào lớp → gửi Hộp quà"
+      ],
+      "answer": 1,
+      "explanation": "Bài 0.3 ghi hành trình: landing page → EC gọi tư vấn → EC lên đơn trên Nhanh.vn → kho vận gửi Hộp quà nhập học và thu COD → bộ phận CS-CD đón gia đình vào lớp.",
+      "ref": "0.3"
+    },
+    {
+      "id": "d0-q11",
+      "prompt": "Ở câu thứ hai của kịch bản (\"...mà mình có để lại thông tin vào...\"), EC phải đọc chính xác thông tin gì?",
+      "options": [
+        "Tên trường con đang học",
+        "Số điện thoại mẹ đã để lại",
+        "Đúng thời gian lead đăng ký, ví dụ \"8:21 sáng nay\"",
+        "Giá gói học và ưu đãi hiện hành"
+      ],
+      "answer": 2,
+      "explanation": "Bài 0.5: câu thứ hai phải \"đọc đúng thời gian đăng kí của lead, ví dụ: 8:21 sáng nay\" để mẹ nhớ ra mình đã để lại thông tin.",
+      "ref": "0.5"
+    },
+    {
+      "id": "d0-q12",
+      "prompt": "Quy tắc CRM: ghi log cuộc gọi trong vòng bao lâu, và không ghi CRM thì sao?",
+      "options": [
+        "Trước giờ checkout 17:40; chỉ bị nhắc nhở",
+        "Trong 30 phút; bị trừ điểm thái độ",
+        "Cuối tuần khi review pipeline; trainer ghi bù",
+        "Trong 10 phút sau khi kết thúc; không ghi CRM thì coi như chưa xảy ra, chưa làm việc"
+      ],
+      "answer": 3,
+      "explanation": "Câu 11 phần kiểm tra Ngày 0: log trong 10 phút sau khi kết thúc cuộc gọi; \"Không ghi CRM = coi như chưa xảy ra/chưa làm việc\".",
+      "ref": "Câu hỏi kiểm tra nhanh"
+    },
+    {
+      "id": "d0-q13",
+      "prompt": "Báo cáo checkout: điền muộn nhất lúc mấy giờ, họp lúc mấy giờ, và không báo cáo đầy đủ, đúng giờ thì sao?",
+      "options": [
+        "Điền muộn nhất 17:40, họp 17:45; không báo cáo đầy đủ, đúng giờ thì mất công ngày đó",
+        "Điền 17:00, họp 17:30; chỉ bị nhắc nhở",
+        "Điền 18:00, họp 18:15; bị trừ 50% công",
+        "Điền trước 17:45, họp 18:00; không ảnh hưởng công"
+      ],
+      "answer": 0,
+      "explanation": "Câu 12 phần kiểm tra Ngày 0: điền muộn nhất 17:40, họp checkout 17:45 (15 phút); EC không chấm công vân tay nên không báo cáo đầy đủ, đúng giờ sẽ mất công ngày đó.",
+      "ref": "Câu hỏi kiểm tra nhanh"
+    },
+    {
+      "id": "d0-q14",
+      "prompt": "Học viên hỏi: \"Em có được cầm kịch bản đọc khi gọi không?\". Trả lời đúng theo Playbook là gì?",
+      "options": [
+        "Được, miễn là đọc trôi chảy",
+        "Tuyệt đối không, vì cầm kịch bản đọc làm mất năng lượng kết nối thật; vì vậy phải đọc to 25 lượt/ngày để thuộc",
+        "Chỉ được cầm trong 2 tuần đầu đi làm",
+        "Được, nhưng chỉ ở phần báo giá"
+      ],
+      "answer": 1,
+      "explanation": "Bài 0.1 nhắc Playbook: \"tuyệt đối không cầm kịch bản đọc khiến năng lượng kết nối thực sự bị mất đi\", nên bootcamp yêu cầu đọc to 25 lượt/ngày.",
+      "ref": "0.1"
+    },
+    {
+      "id": "d0-q15",
+      "prompt": "Bootcamp 5 ngày có những cổng nào và tốt nghiệp được chấm theo tiêu chí gì?",
+      "options": [
+        "Chỉ có một bài thi tốt nghiệp Ngày 5, chấm theo doanh thu",
+        "Test mỗi ngày từ Ngày 1 đến Ngày 5, chấm điểm trung bình",
+        "Test nhập vai #1 cuối Ngày 2 (qua mới gọi thật), test #2 Ngày 4, tốt nghiệp Ngày 5 chấm đạt/không đạt theo kịch bản, giọng, recap, 5 từ chối",
+        "Test #1 Ngày 1, test #2 Ngày 3, tốt nghiệp Ngày 5 chấm theo số cuộc gọi"
+      ],
+      "answer": 2,
+      "explanation": "Bài 0.1: ba cổng là test nhập vai #1 cuối Ngày 2, test #2 Ngày 4 và tốt nghiệp Ngày 5 với bốn tiêu chí bám kịch bản, giọng, recap, xử lý 5 từ chối hàng đầu.",
+      "ref": "0.1"
+    }
+  ]
+}

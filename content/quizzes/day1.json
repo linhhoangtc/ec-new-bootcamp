@@ -1,0 +1,163 @@
+{
+  "key": "day1",
+  "title": "Kiểm tra nhanh – Ngày 1: Quy trình & Intro",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "d1-q1",
+      "prompt": "Trong mock call, học viên nói: \"...mà mình có để lại thông tin vào 8 giờ sáng nay đó ạ\". Lỗi ở đâu?",
+      "options": [
+        "Không có lỗi, nói giờ tròn là đủ",
+        "Phải nói \"sáng nay\" thay cho giờ để tự nhiên hơn",
+        "Phải mở CRM và đọc đúng đến phút, ví dụ \"8:21 sáng nay\"",
+        "Phải bỏ câu này vì phụ huynh không nhớ giờ đăng ký"
+      ],
+      "answer": 2,
+      "explanation": "Bài 1.7 liệt kê lỗi \"Nói '8 giờ sáng nay' thay cho giờ chính xác\" và cách sửa là mở CRM, đọc đến phút; giờ chính xác giúp mẹ nhớ ra mình đã để lại thông tin.",
+      "ref": "1.7"
+    },
+    {
+      "id": "d1-q2",
+      "prompt": "Vì sao Intro hỏi dấu hiệu dậy thì của con trước khi hỏi nhu cầu?",
+      "options": [
+        "Để cá nhân hóa và đặt EC vào vị trí chuyên gia về tuổi dậy thì trong mắt mẹ",
+        "Để xếp lớp theo độ tuổi sinh lý",
+        "Để quyết định gói học phù hợp với con",
+        "Để kiểm tra mẹ có hiểu con hay không"
+      ],
+      "answer": 0,
+      "explanation": "Bài 1.7 (Khung): hỏi dấu hiệu dậy thì \"để EC thành chuyên gia trong mắt mẹ\", cùng với việc hỏi lớp, giới tính, tên con để cá nhân hóa.",
+      "ref": "1.7"
+    },
+    {
+      "id": "d1-q3",
+      "prompt": "Phụ huynh nói \"Chị đang bận, gọi lại sau nhé\" ngay sau câu 2. Câu trả lời đúng bắt buộc có hai điều gì?",
+      "options": [
+        "Xin lỗi đã làm phiền và hứa sẽ gọi lại sau",
+        "Hỏi \"bao giờ chị rảnh ạ?\" và ghi lại giờ mẹ nói",
+        "Đề nghị gửi Zalo và kết thúc cuộc gọi",
+        "Nói rõ cuộc trao đổi chỉ 5–7 phút và đưa lựa chọn giờ cụ thể (bây giờ, hoặc khoảng 4h chiều nay)"
+      ],
+      "answer": 3,
+      "explanation": "Bài 1.7, từ chối sớm 1: \"Cô trao đổi... sẽ vào khoảng 5-7 phút, mẹ muốn trao đổi bây giờ luôn hay cô gọi lại cho mẹ vào khoảng 4h chiều nay\"; nguyên tắc \"LUÔN CẦN CÓ HẸN GIỜ CỤ THỂ\".",
+      "ref": "1.7"
+    },
+    {
+      "id": "d1-q4",
+      "prompt": "Câu nào KHÔNG BAO GIỜ được hỏi khi phụ huynh nói bận?",
+      "options": [
+        "Mẹ muốn trao đổi bây giờ luôn hay cô gọi lại khoảng 4h chiều nay ạ?",
+        "Bao giờ chị rảnh ạ?",
+        "Tối nay 8h cô gọi lại thì mẹ đã sắp xếp được chưa ạ?",
+        "Cuộc trao đổi của cô chỉ khoảng 5–7 phút thôi mẹ ạ"
+      ],
+      "answer": 1,
+      "explanation": "Câu 5 phần kiểm tra Ngày 1: không hỏi \"bao giờ chị rảnh ạ?\" vì không có giờ cụ thể; phải đưa ra 2 lựa chọn giờ.",
+      "ref": "1.7"
+    },
+    {
+      "id": "d1-q5",
+      "prompt": "Đã xử lý \"bận\" mà mẹ vẫn nói \"Thôi chị bận lắm em gửi zalo đi\". EC làm gì?",
+      "options": [
+        "Đồng ý add Zalo gửi website để mẹ nắm tổng quan, nói rõ vẫn cần trao đổi về tình trạng con, hẹn giờ gọi lại cụ thể (tối nay 8h)",
+        "Gửi Zalo và chờ mẹ chủ động liên hệ lại",
+        "Từ chối gửi Zalo vì chính sách không cho phép gửi tài liệu trước",
+        "Gửi luôn bảng giá qua Zalo để mẹ tự quyết định"
+      ],
+      "answer": 0,
+      "explanation": "Bài 1.7, từ chối sớm 2: EC đồng ý gửi website qua Zalo, nói rõ cần trao đổi về tình trạng con và mong muốn của mẹ, rồi hẹn \"tối nay 8h cô gọi điện lại\".",
+      "ref": "1.7"
+    },
+    {
+      "id": "d1-q6",
+      "prompt": "Trong BizCRM, level L3.2 và L4.2 có nghĩa là gì?",
+      "options": [
+        "L3.2: không nghe máy; L4.2: chưa tư vấn đầy đủ",
+        "L3.2: số hỏng/trùng; L4.2: từ chối sau khi tư vấn",
+        "L3.2: hẹn gọi lại; L4.2: đã tư vấn đầy đủ",
+        "L3.2: hẹn gọi lại; L4.2: chờ chuyển khoản"
+      ],
+      "answer": 2,
+      "explanation": "Bảng level trong bài 1.6: L3.2 là hẹn gọi lại, L4.2 là đã tư vấn đầy đủ; L7.1 mới là chờ chuyển khoản.",
+      "ref": "1.6"
+    },
+    {
+      "id": "d1-q7",
+      "prompt": "CRM tự thu hồi lead trong 4 trường hợp nào?",
+      "options": [
+        "L1 không xử lý trong 24 giờ; L3 dưới 5 cuộc gọi; L4 không đổi trong 3 ngày; L7.1 không xử lý trong 7 ngày",
+        "L1 không xử lý trong 30 phút; L3 dưới 3 cuộc gọi; L4 không đổi trạng thái trong 7 ngày; L7.1 không xử lý trong 24 giờ",
+        "L1 không xử lý trong 10 phút; L3 dưới 3 cuộc gọi; L4 không đổi trong 7 ngày; L7.1 không xử lý trong 48 giờ",
+        "L1 không xử lý trong 30 phút; L3 dưới 2 cuộc gọi; L4 không đổi trong 14 ngày; L7.1 không xử lý trong 24 giờ"
+      ],
+      "answer": 1,
+      "explanation": "Bài 1.6 liệt kê 4 luật thu hồi: L1 quá 30 phút, L3 dưới 3 cuộc gọi, L4 không đổi trạng thái 7 ngày, L7.1 quá 24 giờ.",
+      "ref": "1.6"
+    },
+    {
+      "id": "d1-q8",
+      "prompt": "Sau cuộc gọi, học viên chuyển lead sang L3.2 và ghi log \"PH bận, đã gọi\". Lỗi ở đâu?",
+      "options": [
+        "Không có lỗi, log như vậy là đủ",
+        "Phải chuyển sang L5.1 vì phụ huynh bận là từ chối",
+        "Phải chuyển sang L4.1 vì đã liên hệ được với phụ huynh",
+        "L3.2 phải có giờ hẹn gọi lại cụ thể, và log phải ghi tình trạng, phản hồi, bước tiếp theo"
+      ],
+      "answer": 3,
+      "explanation": "Bài 1.6: log chung chung kiểu \"đã gọi\" không được chấp nhận, và L3.2 không được lưu nếu thiếu giờ hẹn; log mẫu của trainer là \"PH bận, hẹn 16:00, con lớp 6\".",
+      "ref": "1.6"
+    },
+    {
+      "id": "d1-q9",
+      "prompt": "Mô hình 4R trong buổi BGH gồm những gì?",
+      "options": [
+        "Roots (hiểu mình, hiểu con), Responses (đổi cách đồng hành), Routines (2 thói quen tốt cùng nhau), Recognition (ghi nhận tiến bộ thật)",
+        "Rules, Rewards, Results, Review",
+        "Roots, Rewards, Routines, Results",
+        "Respect, Responses, Routines, Relationship"
+      ],
+      "answer": 0,
+      "explanation": "Phiếu quan sát bài 1.4, câu 4: 4R là Roots, Responses, Routines, Recognition.",
+      "ref": "1.4"
+    },
+    {
+      "id": "d1-q10",
+      "prompt": "Mẹ nói: \"Nói thì lườm, quát thì im re\". Nỗi sợ phía sau là gì và EC nói gì trước tiên?",
+      "options": [
+        "Sợ con học kém; EC giới thiệu ngay lớp kỹ năng sống",
+        "Sợ tốn tiền; EC báo giá ưu đãi để mẹ yên tâm",
+        "Sợ mất kết nối với con; EC ghi nhận trước: \"Em hiểu mà chị. Nhiều mẹ cũng chia sẻ với em như vậy.\"",
+        "Sợ mất kết nối với con; EC khuyên mẹ nên nói nhẹ nhàng hơn với con"
+      ],
+      "answer": 2,
+      "explanation": "Bài 1.5: trainer làm mẫu gọi tên nỗi sợ \"mẹ đang sợ mất kết nối với con\" và dạy ghi nhận trước khi dẫn dắt, không vội đưa giải pháp.",
+      "ref": "1.5"
+    },
+    {
+      "id": "d1-q11",
+      "prompt": "Cổng tiếp theo sau Ngày 1 là gì và điều kiện để được gọi thật?",
+      "options": [
+        "Mock call Intro lúc 17:00 hôm nay; trượt là bị loại khỏi bootcamp",
+        "Test nhập vai #1 cuối Ngày 2; qua mới được gọi thật",
+        "Test nhập vai #2 Ngày 4; qua mới được gọi thật",
+        "Thi tốt nghiệp Ngày 5; qua mới được gọi thật"
+      ],
+      "answer": 1,
+      "explanation": "Bài 1.3 và phần mở đầu Ngày 1: Ngày 1 chưa có cổng loại; cổng đầu tiên là test nhập vai #1 cuối Ngày 2, qua mới được gọi thật.",
+      "ref": "1.3"
+    },
+    {
+      "id": "d1-q12",
+      "prompt": "Phụ huynh nói \"Chị thấy quảng cáo 199k\". EC nên làm gì?",
+      "options": [
+        "Nói gói 199k đã hết và báo giá gói toàn diện ngay",
+        "Giải thích gói 199k không hiệu quả để mẹ bỏ ý định",
+        "Chuyển lead sang L5.1 vì mẹ chỉ muốn gói rẻ",
+        "Hỏi phân loại ngay: \"À thế là mẹ đang tìm hiểu TeenCare 199k đúng không?\", không tranh luận, rồi quay về kịch bản"
+      ],
+      "answer": 3,
+      "explanation": "Bài 1.7, từ chối sớm 3: tài liệu dặn \"Hỏi phân loại ph ngay từ đầu\", sau đó giải thích hai gói và quay về kịch bản bằng câu \"Giờ cô chia sẻ với mẹ kỹ hơn về TeenCare...\".",
+      "ref": "1.7"
+    }
+  ]
+}

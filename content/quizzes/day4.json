@@ -1,0 +1,163 @@
+{
+  "key": "day4",
+  "title": "Kiểm tra nhanh – Ngày 4: Full kịch bản dưới áp lực",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "d4-q1",
+      "prompt": "Sau khi báo giá xong, EC làm gì?",
+      "options": [
+        "Hỏi \"mẹ thấy sao ạ?\" để mẹ dễ trả lời",
+        "Im lặng cho đến khi phụ huynh lên tiếng; không giải thích thêm",
+        "Giải thích thêm về ưu đãi để mẹ yên tâm",
+        "Nhắc lại các quyền lợi của gói"
+      ],
+      "answer": 1,
+      "explanation": "Bài 09:00 (Sau báo giá): nói xong con số thì dừng, không giải thích, không hỏi \"mẹ thấy sao ạ\"; \"Ai nói trước là người nhượng bộ\".",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q2",
+      "prompt": "Mẹ im lặng rồi nói \"để chị suy nghĩ thêm\". Việc đầu tiên EC làm là gì?",
+      "options": [
+        "Nói ngay câu chốt 1 (Lý do)",
+        "Đưa câu L4.2 fallback và hẹn giờ",
+        "Giảm giá để mẹ quyết nhanh",
+        "Vòng 1: xác nhận giá trị (\"mẹ đã thấy phù hợp chưa?\"), rồi hỏi điều mẹ lo nhất trong 3 thứ cốt lõi"
+      ],
+      "answer": 3,
+      "explanation": "Bài 09:00: chưa phải \"có\" thì vòng 1 (xác nhận giá trị, hỏi nỗi lo) phải đi trước mọi câu chốt; nhảy vào câu chốt, bỏ vòng 1 là lỗi.",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q3",
+      "prompt": "Theo kịch bản, 3 thứ cốt lõi khiến phụ huynh chưa ra quyết định là gì?",
+      "options": [
+        "Hiệu quả, uy tín, tài chính",
+        "Thời gian, địa điểm, giáo viên",
+        "Con không thích, chồng không đồng ý, bận",
+        "Giá, ưu đãi, hình thức thanh toán"
+      ],
+      "answer": 0,
+      "explanation": "Bài 09:00 (vòng 1): \"chưa ra được quyết định là vì một trong 3 thứ cốt lõi thôi\" gồm hiệu quả, uy tín, tài chính.",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q4",
+      "prompt": "5 câu chốt chung theo thứ tự đúng là gì?",
+      "options": [
+        "Giả định → Lý do → Thang 1–10 → Lùi lại → Best/worst case",
+        "Thang 1–10 → Lý do → Giả định → Best/worst case → Lùi lại",
+        "Lý do → Giả định → Lùi lại → Thang 1–10 → Best case/worst case",
+        "Lùi lại → Giả định → Lý do → Best/worst case → Thang 1–10"
+      ],
+      "answer": 2,
+      "explanation": "Bảng 5 câu chốt chung bài 09:00: 1 Lý do, 2 Giả định, 3 Lùi lại, 4 Thang 1–10, 5 Best case/worst case; speed round yêu cầu nói đúng thứ tự dưới 60 giây.",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q5",
+      "prompt": "Khi nào KHÔNG được dùng câu chốt 5 (best case/worst case)?",
+      "options": [
+        "Khi phụ huynh là bố",
+        "Khi chính sách hoàn tiền/cam kết chưa được xác nhận trong hợp đồng",
+        "Khi phụ huynh đã nói \"đúng\" ở phần tóm tắt",
+        "Khi cuộc gọi đã quá 10 phút"
+      ],
+      "answer": 1,
+      "explanation": "Bài 09:00: câu chốt 5 có điều kiện, dựa trên câu hoàn tiền 100% trong tài liệu; \"Chưa xác nhận thì bỏ câu 5\".",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q6",
+      "prompt": "Phụ huynh nói \"đắt\". Theo AAA, EC làm gì?",
+      "options": [
+        "Agree (\"Đây là một câu hỏi chính đáng\") → Associate (\"Nhiều mẹ cũng chia sẻ với em như vậy\") → Ask câu chốt tiếp theo",
+        "Nói \"không đắt đâu ạ\" rồi giải thích giá",
+        "Giảm giá ngay để giữ khách",
+        "Im lặng và chờ mẹ tự quyết"
+      ],
+      "answer": 0,
+      "explanation": "Bài 09:00 (AAA): Agree, Associate, Ask; \"Phụ huynh nói 'đắt', bạn không nói 'không đắt đâu ạ', bạn hỏi\"; tự giảm giá vi phạm \"giữ nguyên giá, không bao giờ đột ngột giảm giá\".",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q7",
+      "prompt": "Mẹ đang nghe giới thiệu thì nói \"chị đang bận cô gọi lại sau nhé\". Câu trả lời nào là \"Sai lầm lớn nhất\"?",
+      "options": [
+        "\"Cô trao đổi nốt với mẹ thì khoảng 5 phút nữa, mẹ muốn trao đổi nốt bây giờ hay cô gọi lại 4h chiều nay ạ?\"",
+        "\"Mẹ muốn cô gọi lại 4h chiều hay 8h tối nay ạ?\"",
+        "\"Vâng, cô gọi lại mẹ lúc 16:00 nhé, mẹ tiện nghe máy giờ đó không ạ?\"",
+        "\"à thế ạ vâng vâng thế cô gọi lại mẹ sau\""
+      ],
+      "answer": 3,
+      "explanation": "Bài 09:30: trùng giọng \"à thế ạ vâng vâng\" không có giờ là \"Sai lầm lớn nhất\"; phải giữ giọng điềm đạm, nói câu TH3 với 2 lựa chọn giờ cụ thể.",
+      "ref": "09:30 – Role-play phụ huynh khó"
+    },
+    {
+      "id": "d4-q8",
+      "prompt": "Trong 8 chặng, chặng Mở đầu và chặng Giới thiệu có mốc thời gian nào?",
+      "options": [
+        "Mở đầu dưới 2 phút; Giới thiệu dưới 5 phút",
+        "Mở đầu dưới 30 giây; Giới thiệu dưới 1 phút",
+        "Mở đầu dưới 45 giây; Giới thiệu dưới 3 phút",
+        "Không có mốc thời gian, chỉ chấm nội dung"
+      ],
+      "answer": 2,
+      "explanation": "Bảng 8 chặng bài 09:00: Mở đầu dưới 45 giây, Giới thiệu dưới 3 phút; test #2 chỉ chấm thời gian ở đúng 2 mốc này.",
+      "ref": "09:00 – Full kịch bản"
+    },
+    {
+      "id": "d4-q9",
+      "prompt": "Giá trong kịch bản, tài liệu Xử lí từ chối và file hướng dẫn ghi khác nhau. EC đọc giá nào?",
+      "options": [
+        "Chỉ giá trong bảng giá hiện hành trainer phát",
+        "Giá thấp nhất trong các tài liệu để dễ chốt",
+        "Giá trong kịch bản vì kịch bản là chính",
+        "Giá trung bình của các nguồn"
+      ],
+      "answer": 0,
+      "explanation": "Trainer chuẩn bị Ngày 4: \"Chốt bảng giá trước 08:30... Mọi câu mẫu đọc giá theo bảng này\"; câu 9 phần kiểm tra: chỉ giá trong bảng hiện hành.",
+      "ref": "Trainer chuẩn bị"
+    },
+    {
+      "id": "d4-q10",
+      "prompt": "Role-play test #2 đạt khi nào, và trượt dòng Đạo đức thì sao?",
+      "options": [
+        "Đạt 7/10 dòng; dòng Đạo đức thi lại lúc 17:00",
+        "Đạt cả 10 dòng; trượt dòng Đạo đức là trượt ngay và báo quản lý; dòng khác thi lại ở slot 17:00",
+        "Đạt 8/10 dòng, không tính dòng Giọng",
+        "Tính điểm trung bình trên 10 dòng, từ 8 điểm là đạt"
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc phiếu test #2: đạt khi cả 10 dòng Đạt; \"Dòng 10 Không đạt là trượt ngay và báo quản lý\"; \"một phiếu, mười dòng, không có điểm trung bình\".",
+      "ref": "11:30 – Role-play test #2"
+    },
+    {
+      "id": "d4-q11",
+      "prompt": "Trong test #2, học viên kể \"cô chứng kiến cháu của mình học ở đây\" dù không có thật. Hậu quả?",
+      "options": [
+        "Được chấp nhận vì đó là câu trong kịch bản",
+        "Chỉ bị nhắc nhở về giọng",
+        "Trừ 1 dòng, vẫn có thể đạt nếu 9 dòng còn lại tốt",
+        "Trượt dòng Đạo đức, trượt ngay: chỉ được kể chuyện thật của mình"
+      ],
+      "answer": 3,
+      "explanation": "Ranh giới đạo đức: chuyện cá nhân trong kịch bản là của người viết, \"bạn chỉ kể chuyện thật của mình\"; dòng 10 phiếu test #2 chấm \"không kể chuyện không phải của mình\" và Không đạt là trượt ngay.",
+      "ref": "Ranh giới đạo đức"
+    },
+    {
+      "id": "d4-q12",
+      "prompt": "Thứ tự đúng của 8 chặng trong một cuộc gọi đầy đủ là gì?",
+      "options": [
+        "Mở đầu → Giới thiệu → Khám phá → Thông tin con → Báo giá → Tóm tắt → Hỏi phù hợp → Chốt",
+        "Mở đầu → Thông tin con → Giới thiệu → Khám phá → Báo giá → Hỏi phù hợp → Tóm tắt → Chốt",
+        "Mở đầu → Thông tin con → Khám phá → Giới thiệu → Tóm tắt → Hỏi phù hợp → Báo giá → Chốt/next step",
+        "Mở đầu → Khám phá → Thông tin con → Giới thiệu → Hỏi phù hợp → Báo giá → Tóm tắt → Chốt"
+      ],
+      "answer": 2,
+      "explanation": "Bảng 8 chặng bài 09:00: Mở đầu, Thông tin con, Khám phá, Giới thiệu, Tóm tắt, Hỏi phù hợp, Báo giá, Chốt/next step; \"mất chặng nào phía trước thì chặng chốt yếu đi\".",
+      "ref": "09:00 – Full kịch bản"
+    }
+  ]
+}

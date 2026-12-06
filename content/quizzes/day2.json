@@ -1,0 +1,163 @@
+{
+  "key": "day2",
+  "title": "Kiểm tra nhanh – Ngày 2: Discovery: hỏi đúng, đào sâu, tóm lại",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "d2-q1",
+      "prompt": "Câu mở đầu nào đúng kịch bản?",
+      "options": [
+        "Alo mẹ X ạ",
+        "Alo có phải chị X đang nghe máy không ạ?",
+        "Chào chị X, em gọi từ TeenCare ạ",
+        "Alo, em là Huyền bên TeenCare, chị có rảnh không ạ?"
+      ],
+      "answer": 0,
+      "explanation": "Bài 1 (Huddle): mở bằng \"Alo có phải chị X đang nghe máy không ạ?\" làm phụ huynh nhận ra ngay đây là telesales; phải nói đúng câu \"Alo mẹ X ạ\".",
+      "ref": "1. Huddle"
+    },
+    {
+      "id": "d2-q2",
+      "prompt": "Câu thông cảm trong phần mở đầu phải giữ nguyên chữ nào?",
+      "options": [
+        "\"do hệ thống bên cô quá tải nên mẹ thông cảm\"",
+        "\"do phụ huynh đang đăng kí hơi đông một chút nên mẹ thông cảm cho cô và nhà trường ạ\"",
+        "\"do cô bận quá nên giờ mới gọi được\"",
+        "\"do bên cô đang thiếu nhân viên tư vấn\""
+      ],
+      "answer": 1,
+      "explanation": "Bài 1 (Huddle): đổi thành \"hệ thống bên cô quá tải\" làm phụ huynh lo dịch vụ kém; phải giữ đúng chữ \"phụ huynh đang đăng kí hơi đông\".",
+      "ref": "1. Huddle"
+    },
+    {
+      "id": "d2-q3",
+      "prompt": "Con trai đang học lớp 6. EC hỏi câu dậy thì nào?",
+      "options": [
+        "\"con đã bước vào quá trình dậy thì, mộng tinh chưa mẹ ha...\"",
+        "\"con đã bước vào quá trình dậy thì, cụ thể là có kinh nguyệt chưa mẹ\"",
+        "\"con đã có các dấu hiệu tiền dậy thì như phần đầu ngực nhú, mọc mụn...\"",
+        "\"con đã có các dấu hiệu tiền dậy thì như mọc lông nách, lông mu, bắt đầu thay đổi tính cách tâm sinh lí nhiều chưa\""
+      ],
+      "answer": 3,
+      "explanation": "Bài 2: con trai dưới lớp 7 dùng nhánh tiền dậy thì (lông nách, lông mu, thay đổi tính cách); câu \"mộng tinh\" chỉ dùng cho con trai từ lớp 7.",
+      "ref": "2. Mở discovery"
+    },
+    {
+      "id": "d2-q4",
+      "prompt": "Vì sao EC phải nói rành mạch các từ \"kinh nguyệt\", \"mộng tinh\", \"lông mu\" khi hỏi câu dậy thì?",
+      "options": [
+        "Để phụ huynh thấy EC đã học y khoa",
+        "Để cuộc gọi nhanh hơn",
+        "Để giữ hình ảnh chuyên gia: phụ huynh có thể ngại chứ mình không ngại; nói lí nhí làm mất cơ hội mở cảm xúc",
+        "Để kiểm tra phụ huynh có đang nghe không"
+      ],
+      "answer": 2,
+      "explanation": "Bài 2 (Khung): phải nói rành mạch như bác sĩ, \"phụ huynh có thể ngại chứ mình không ngại\"; nói lí nhí hoặc bỏ qua câu dậy thì là mất hình ảnh chuyên gia.",
+      "ref": "2. Mở discovery"
+    },
+    {
+      "id": "d2-q5",
+      "prompt": "Câu hỏi vui \"thế con đã có người yêu đây chưa mẹ\" có mục đích gì?",
+      "options": [
+        "Tạo liên minh giữa thầy cô và mẹ; phụ huynh cười là \"khoảnh khắc vàng\" để đi vào chuyện thay đổi tuổi teen",
+        "Thu thập thông tin để xếp lớp theo giới tính",
+        "Kiểm tra mức độ cởi mở của mẹ để quyết định có pitch hay không",
+        "Làm mẹ lo lắng hơn để tăng nhu cầu đăng ký"
+      ],
+      "answer": 0,
+      "explanation": "Bài 2 (Khung) theo file hướng dẫn: câu hỏi vui tạo một \"liên minh\" giữa thầy cô và mẹ; nếu phụ huynh cười thì đó là \"khoảnh khắc vàng\".",
+      "ref": "2. Mở discovery"
+    },
+    {
+      "id": "d2-q6",
+      "prompt": "EC hỏi \"vì sao là bây giờ\", mẹ trả lời \"thì thấy cần thôi\". EC nên làm gì?",
+      "options": [
+        "Chấp nhận câu trả lời và chuyển sang tóm lại",
+        "Hỏi tiếp: \"Điều gì gần đây khiến mẹ thấy cần ạ?\"",
+        "Giải thích vì sao tuổi này cần học ngay",
+        "Hỏi lại câu \"vì sao là bây giờ\" với giọng mạnh hơn"
+      ],
+      "answer": 1,
+      "explanation": "Bài 4 (Lỗi thường gặp): mẹ trả lời \"thì thấy cần thôi\" mà học viên chấp nhận luôn là lỗi; phải hỏi tiếp \"Điều gì gần đây khiến mẹ thấy cần ạ?\" để lấy lý do Why now.",
+      "ref": "4. Nhường con"
+    },
+    {
+      "id": "d2-q7",
+      "prompt": "Ba câu \"nhổ răng\" (pulling teeth) dùng để đào sâu là gì?",
+      "options": [
+        "Mẹ thấy sao ạ? / Mẹ có đồng ý không? / Mẹ muốn đăng ký chưa?",
+        "Con học lớp mấy? / Con trai hay con gái? / Con tên gì?",
+        "Mẹ đã thử cách nào? / Cách đó có hiệu quả không? / Mẹ muốn cô tư vấn gì?",
+        "Vì sao ạ? / Mẹ kể thêm cho cô với? / Mẹ cho cô một ví dụ gần đây?"
+      ],
+      "answer": 3,
+      "explanation": "Bài 3 (Khung): có 3 công cụ \"nhổ răng\" là \"Vì sao ạ? / Mẹ kể thêm cho cô với? / Mẹ cho cô một ví dụ gần đây?\".",
+      "ref": "3. Pulling teeth"
+    },
+    {
+      "id": "d2-q8",
+      "prompt": "Mẹ nói: \"ừ con nhà chị dậy thì cũng trái tính trái nết\". Câu mirroring đúng theo kịch bản là gì?",
+      "options": [
+        "\"Dạ, tuổi này nhiều bạn như vậy, mẹ đừng lo ạ\"",
+        "\"Vậy mẹ đã thử nói chuyện với con chưa ạ?\"",
+        "\"...à cũng trái tính trái nết\"",
+        "\"Dậy thì là giai đoạn con rất cần được định hướng mẹ ạ\""
+      ],
+      "answer": 2,
+      "explanation": "Bài 3 trích mẫu mirroring trong kịch bản: nhắc lại lời mẹ \"...à cũng trái tính trái nết\" trước khi hỏi tiếp; không khuyên, không giải thích.",
+      "ref": "3. Pulling teeth"
+    },
+    {
+      "id": "d2-q9",
+      "prompt": "Persona B xả liên tục rồi hỏi \"thế chị phải làm sao hả em?\". EC làm gì?",
+      "options": [
+        "Ghi nhận, hứa sẽ trao đổi phương pháp sau khi nắm đủ về con, mirroring một câu ngắn rồi hỏi tiếp câu đào sâu",
+        "Khuyên mẹ thử nói chuyện nhẹ nhàng với con xem sao",
+        "Chuyển ngay sang giới thiệu chương trình vì mẹ đã có nhu cầu",
+        "Để mẹ xả hết cho nhẹ lòng rồi mới hỏi tiếp"
+      ],
+      "answer": 0,
+      "explanation": "Bài 3 và 7: discovery là \"intake\", không tư vấn; khuyên sớm làm mẹ muốn \"tự thử\", để mẹ xả xong thấy nhẹ thì vấn đề \"không còn đủ quan trọng và khẩn cấp\".",
+      "ref": "3. Pulling teeth"
+    },
+    {
+      "id": "d2-q10",
+      "prompt": "Một lời tóm lại cuối discovery đạt chuẩn phải có những gì?",
+      "options": [
+        "Tên con và lớp, kết bằng \"mẹ thấy sao ạ?\"",
+        "Giới thiệu chương trình và giá, kết bằng \"mẹ đăng ký nhé?\"",
+        "Lời khuyên cho mẹ và một câu động viên",
+        "Biểu hiện + con số + từ bao giờ + mong muốn + lý do bây giờ, kết bằng \"đúng không ạ\" và phụ huynh nói \"đúng\""
+      ],
+      "answer": 3,
+      "explanation": "Bài 5: trainer chỉ trả lời \"đúng\" khi lời tóm lại có đủ biểu hiện, con số, thời điểm, mong muốn, lý do bây giờ; tóm lại chung chung như \"con cần tự tin hơn ạ\" không đạt.",
+      "ref": "5. Tóm lại"
+    },
+    {
+      "id": "d2-q11",
+      "prompt": "Câu kết nào đạt tiêu chí \"bước tiếp theo có giờ chính xác\"?",
+      "options": [
+        "\"Hôm nào cô gọi lại cho mẹ nhé\"",
+        "\"Cô hẹn mẹ thứ Ba, ngày 10, lúc 20:00 cô Lan gọi lại; giờ đó mẹ tiện nghe máy không ạ?\"",
+        "\"Cô sẽ gửi Zalo, mẹ xem rồi nhắn cô nhé\"",
+        "\"Mẹ rảnh lúc nào thì gọi lại cho cô ạ\""
+      ],
+      "answer": 1,
+      "explanation": "Bài 5: chỉ chấp nhận ngày + giờ + người gọi, đọc lại lịch cho mẹ xác nhận; hẹn mơ hồ kiểu \"hôm nào cô gọi lại\" không đạt.",
+      "ref": "5. Tóm lại"
+    },
+    {
+      "id": "d2-q12",
+      "prompt": "Role-play test #1: 5 tiêu chí bắt buộc (có dấu *) là gì?",
+      "options": [
+        "Câu hỏi dậy thì, câu vui, câu hỏi mở, mirroring, giọng",
+        "Mở đầu từ trí nhớ, câu vui, mirroring, giọng, không tư vấn",
+        "Mở đầu từ trí nhớ; discovery có con số; ≥3 câu đào sâu; tóm lại và phụ huynh nói \"đúng\"; bước tiếp theo có giờ chính xác",
+        "Giọng, mirroring, không tư vấn, câu hỏi mở, nhường con"
+      ],
+      "answer": 2,
+      "explanation": "Phiếu chấm bài 8: đạt khi có toàn bộ 5 tiêu chí dấu * (1, 4, 5, 9, 10) và ≥ 9/11 tiêu chí; 5 tiêu chí đó là thuộc lòng, có con số, đào ≥3 lần, phụ huynh nói \"đúng\", hẹn có giờ.",
+      "ref": "8. Role-play test #1"
+    }
+  ]
+}
