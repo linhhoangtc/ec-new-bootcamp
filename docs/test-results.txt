@@ -1,0 +1,12 @@
+ RUN  v5.1.2 ec-new-bootcamp
+ ✓ tests/curriculum.test.ts (10 tests) 6ms
+ ✓ tests/quizzes.test.ts (20 tests) 19ms
+ ✓ tests/content.test.ts (14 tests) 42ms
+ ✓ tests/smoke.test.ts (6 tests) 155ms
+ ✓ tests/progress.test.ts (19 tests) 5ms
+ ✓ tests/coach.test.ts (10 tests) 13ms
+ ✓ tests/db.test.ts (7 tests) 1142ms
+ Test Files  7 passed (7)
+      Tests  86 passed (86)
+   Start at  10:53:56
+   Duration  1.27s (tests 62%, import 22%, transform 15%, worker 1%)
