@@ -195,6 +195,8 @@ Cấu trúc buổi BGH theo slide: nội quy buổi học → giới thiệu BGH
 - L4 không đổi trạng thái trong 7 ngày.
 - L7.1 không được xử lý trong 24 giờ.
 
+{{illustration:crm-pipeline}}
+
 *Luật CRM (không thể vi phạm):* ghi log mọi cuộc gọi trong 10 phút sau khi kết thúc · không tự đóng lead (Lost) khi chưa có lý do cụ thể · không động vào lead của người khác khi chưa được đồng ý · review pipeline mỗi tuần là bắt buộc · bỏ follow-up bị trừ điểm đánh giá hiệu suất.
 
 *Công cụ:* lên đơn và thanh toán trên Nhanh.vn · gọi qua hệ thống Bizfly · nhắn Zalo theo mẫu đã duyệt.
@@ -216,6 +218,8 @@ Cấu trúc buổi BGH theo slide: nội quy buổi học → giới thiệu BGH
 **Mục tiêu:** Nói Intro đúng từng chữ, đúng giọng, và giữ được cuộc gọi khi phụ huynh từ chối sớm.
 
 **Khung (vì sao):** Mỗi câu Intro có một việc. Đọc đúng giờ đăng ký để mẹ nhớ ra mình đã để lại thông tin. Xin lỗi vì gọi muộn để tạo thiện cảm. Nêu lý do gọi là "trao đổi… và hướng dẫn gia đình học", tức là EC dẫn dắt ngay từ đầu. Hỏi lớp, giới tính, tên con để cá nhân hóa. Hỏi dấu hiệu dậy thì để EC thành chuyên gia trong mắt mẹ. Câu hỏi vui về người yêu để mẹ thả lỏng. Cuối cùng là câu hỏi mở nhu cầu. Mirroring và đào sâu nhu cầu là bài của Ngày 2.
+
+{{illustration:call-flow}}
 
 **Trainer làm mẫu – Intro nguyên văn:**
 
@@ -288,6 +292,8 @@ Mỗi vòng: làm → trainer góp 1 điểm sửa → làm lại đến khi đ�
 **Mục tiêu:** 25 lượt đọc to Intro. Từ lượt 20 trở đi không nhìn giấy.
 
 **Khung (vì sao):** Playbook: không cầm kịch bản đọc khi gọi. Muốn thế thì phải thuộc.
+
+{{illustration:script-reps}}
 
 **Trainer làm mẫu:** Đọc Intro 1 lượt đúng tốc độ gọi thật (khoảng 60 giây, chưa tính lời phụ huynh).
 

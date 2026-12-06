@@ -46,6 +46,8 @@ Buổi sáng học viên học phần pitch và chốt: từ "Đầu tiên là v
 
 **Khung (vì sao):** Theo file hướng dẫn, "Kịch bản là một bản đồ được kiến trúc theo nhận thức về hành trình ra quyết định". Có lúc lệch thì phải nhanh chóng quay lại lộ trình chính. Cả bản đồ phục vụ việc giúp phụ huynh tự trả lời 3 câu hỏi: **Why change – Why us – Why now**. Blueprint gói lại thành công thức: nêu vấn đề của chính mẹ → giải pháp → ai thực hiện (nâng tầm mentor) → hỏi "Mẹ thấy như vậy có giúp được cho con không?", lặp lại cho mỗi vấn đề. Đoạn pitch trong kịch bản dài hơn mốc 2–3 phút của blueprint. [CẦN BỔ SUNG: TeenCare chốt thời lượng pitch mục tiêu. Playbook đặt thời lượng nói 6–8 phút/cuộc ở tuần 2.]
 
+{{illustration:call-flow}}
+
 | # | Khối | Câu mở khối (nguyên văn) | Nhiệm vụ (theo file hướng dẫn) | Blueprint |
 |---|---|---|---|---|
 | 1 | Định vị TeenCare | "Đầu tiên là về bên cô thì tập đoàn giáo dục TeenCare là một trong những đơn vị lâu đời nhất ở VN…" | "Neo khung" ở tầm cao, tăng giá trị cảm nhận; nói chắc, tự hào | Ai thực hiện |

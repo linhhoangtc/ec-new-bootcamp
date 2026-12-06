@@ -17,28 +17,30 @@ export const STAFF_LINKS = [
 
 export function Header({ user, links = [] }: { user: CurrentUser; links?: { href: string; label: string }[] }) {
   return (
-    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 font-bold">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-gradient text-xs font-bold text-brand-ink">EC</span>
-          <span className="hidden sm:inline">EC New Bootcamp</span>
+    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white">
+      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
+        <Link href="/" className="flex shrink-0 items-center gap-3">
+          {/* Brand rule: the logo is the original file, never redrawn; 152:26 ratio, dark text beside it */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- brand asset served as-is */}
+          <img src="/brand/logo.svg" alt="TeenCare" className="h-[26px] w-auto" />
+          <span className="hidden border-l border-slate-200 pl-3 whitespace-nowrap text-sm font-semibold text-brand-ink lg:inline">EC New Bootcamp</span>
         </Link>
-        <nav className="flex gap-1 text-sm">
+        <nav className="flex min-w-0 gap-1 overflow-x-auto text-sm">
           {links.map((l) => (
-            <Link key={l.href} href={l.href} className="rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">
+            <Link key={l.href} href={l.href} className="whitespace-nowrap rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">
               {l.label}
             </Link>
           ))}
         </nav>
-        <div className="ml-auto flex items-center gap-3 text-sm">
-          {user.role === "lead" && <Link href="/quan-tri" className="rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">Quản trị</Link>}
-          <Link href="/tai-khoan" className="rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">Tài khoản</Link>
-          <span className="hidden text-right sm:block">
-            <span className="block font-semibold leading-tight">{user.name}</span>
+        <div className="ml-auto flex shrink-0 items-center gap-2 text-sm">
+          {user.role === "lead" && <Link href="/quan-tri" className="whitespace-nowrap rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">Quản trị</Link>}
+          <Link href="/tai-khoan" className="whitespace-nowrap rounded-md px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-100">Tài khoản</Link>
+          <span className="hidden text-right md:block">
+            <span className="block whitespace-nowrap font-semibold leading-tight">{user.name}</span>
             <span className="text-xs text-slate-500">{ROLE_LABEL[user.role]}</span>
           </span>
           <form action={logoutAction}>
-            <button className="btn-ghost px-3 py-1.5">Đăng xuất</button>
+            <button className="btn-ghost whitespace-nowrap px-3 py-1.5">Đăng xuất</button>
           </form>
         </div>
       </div>

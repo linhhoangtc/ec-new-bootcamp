@@ -41,6 +41,8 @@ Tốt nghiệp diễn ra chiều ngày 5. Kết quả là Đạt hoặc Không �
 
 ## Phiếu chấm tốt nghiệp
 
+{{illustration:graduation-scorecard}}
+
 Học viên: ............ Ngày: ............ Trainer: ............
 
 | # | Dòng | Nguồn bằng chứng | Đạt khi (quan sát được) | Đạt / Không đạt | Bằng chứng |

@@ -6,7 +6,7 @@ import { and, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import { assertRole, signIn, signOut, getCurrentUser, homeFor } from "@/lib/auth";
 import { getDb, schema } from "@/lib/db";
-import { ALL_TASKS, DAYS, TESTS, TEST_ROWS, type TestId } from "@/lib/curriculum";
+import { ALL_TASKS, DAYS, TEST_ROWS, type TestId } from "@/lib/curriculum";
 import { readQuiz, grade, isQuizKey } from "@/lib/quizzes";
 import { loadHire, computeProgress } from "@/lib/progress";
 import { dayKey } from "@/lib/time";

@@ -41,6 +41,8 @@ Ngày 0 không học theo giờ cố định. Bảng dưới đây chia theo m�
 
 **Khung (vì sao):** Playbook ghi: "Niềm tin bắt đầu từ hiểu sản phẩm – và điều này bắt đầu từ trước ngày đầu tiên." Bootcamp chấm bằng cổng: test nhập vai #1 cuối Ngày 2 (qua mới được gọi thật), test #2 Ngày 4, tốt nghiệp Ngày 5 chấm đạt/không đạt theo bốn tiêu chí: bám kịch bản, giọng, tóm tắt lại (recap), xử lý 5 từ chối hàng đầu. Học viên cần biết luật chơi từ trước.
 
+{{illustration:roadmap-5-days}}
+
 **Trainer làm mẫu:** Tin chào mừng gửi học viên (trainer sửa tên và ngày):
 
 > Chào [tên], chào mừng em đến với đội EC TeenCare. Ngày 1 của em bắt đầu lúc 08:30 ngày [ngày]. Trước đó em cần hoàn thành phần tự học đính kèm: đọc Sales Playbook, EC Module 1, Kịch bản tư vấn; xem các video phụ huynh; nghe 3 cuộc gọi mẫu; và làm bài quiz đầu vào (cần đạt từ 85% trở lên). Anh/chị sẽ gọi 1:1 với em lúc [giờ] ngày [ngày]. Có link nào không mở được thì nhắn anh/chị ngay nhé.
@@ -127,6 +129,8 @@ Theo kịch bản hiện hành: con học 2 buổi/tuần (1 buổi tâm lý và
 
 **Khung (vì sao):** Playbook: "Chúng ta không gọi cho 'một người ngẫu nhiên'." Người quyết định chính: mẹ 30–45 tuổi, nhân viên văn phòng, chủ shop, giáo viên hoặc kinh doanh nhỏ, sống ở thành phố lớn, dùng Facebook và Zalo, thanh toán online được, có 1–2 con 8–16 tuổi. Mẹ nói những câu như "Con chị lười kinh khủng." hay "Suốt ngày dán mắt vào điện thoại, xem gì cũng không biết." Mẹ sợ con tụt lại phía sau, sợ mất kết nối với con. Mỗi cuộc gọi giúp mẹ tự trả lời 3 câu hỏi: Why change, Why us, Why now.
 
+{{illustration:parent-persona}}
+
 **Trainer làm mẫu:** Giọng "nhẹ nhàng, nhưng chắc chắn", theo Playbook:
 > "Em hiểu mà chị. Nhiều mẹ cũng chia sẻ với em như vậy."
 >
@@ -143,6 +147,8 @@ Theo kịch bản hiện hành: con học 2 buổi/tuần (1 buổi tâm lý và
 **Mục tiêu:** Học viên thấy kịch bản được dùng thế nào trong cuộc gọi thật và thuộc 4 câu đầu.
 
 **Khung (vì sao):** Kịch bản hướng dẫn: "Vừa nghe, vừa đọc kịch bản để thấy EC đang sử dụng kịch bản trong thực tế ra sao." Bootcamp học thuộc kịch bản từng chữ (25 lượt đọc to mỗi ngày), vì chỉ khi đã thuộc mới hết phải nhìn giấy.
+
+{{illustration:call-flow}}
 
 **Trainer làm mẫu:** 4 câu đầu, giữ nguyên văn:
 > Alo mẹ X ạ

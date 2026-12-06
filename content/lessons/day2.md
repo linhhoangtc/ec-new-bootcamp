@@ -102,6 +102,8 @@ Cuộc gọi thắng hay thua nằm ở phần discovery: nỗi đau của phụ
 - Câu trả lời đầu tiên của phụ huynh hầu như luôn là bề mặt ("con nhút nhát", "con lười"). Khoảng cách giữa hiện tại và mong muốn càng cụ thể thì phần pitch ngày mai càng có sức nặng.
 - Có 3 công cụ "nhổ răng": **Vì sao ạ? / Mẹ kể thêm cho cô với? / Mẹ cho cô một ví dụ gần đây?**
 
+{{illustration:pulling-teeth}}
+
 **Trainer làm mẫu (nguyên văn ví dụ trong kịch bản):**
 > PH: Mẹ muốn con tự tin hơn chứ con nhà chị nhút nhát lắm
 > Rep: "À mình muốn con tự tin hơn còn hiện tại là vẫn nhút nhát. Con nhút nhát cụ thể như nào hả mẹ? Mẹ kể cô nghe một biểu hiện mà con chưa tự tin gần đây đi?"

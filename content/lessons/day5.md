@@ -78,6 +78,8 @@ Quy trình TeenCare ghép vào khung ngày 4:
 
 **Objection map**
 
+{{illustration:objection-map}}
+
 | Phản đối | Ý thật đằng sau | Câu trả lời TeenCare (nguyên văn) | Câu chốt chung dùng | AAA mẫu |
 |---|---|---|---|---|
 | 1. "Để chị hỏi con nhé" | Theo tài liệu: "Thường phụ huynh nói ‘để hỏi con đã’ không phải vì muốn con quyết, mà vì **mình còn lấn cấn điều gì đó ở phía mình.**" Hoặc sợ con không hợp tác thì phí tiền. | "Ok tức là con mà sẵn sàng là hôm nay mình sẽ đăng kí cho con tham gia luôn đúng không?" / "Thế tối nay khi giới thiệu với con về TeenCare thì mẹ sẽ định nói với con như thế nào ạ?" / "Mẹ chỉ cần nắm tay và bước trước. Khi mẹ vững vàng rồi, con sẽ đi theo." | 2 Giả định → 1 Lý do (mẹ muốn chuẩn bị cho con chính là mẹ đang nghiêm túc) → 3 Lùi lại | A: "Vâng tức là mẹ muốn chuẩn bị cho con tinh thần sẵn sàng đúng không?" A: "Thấy mẹ nghiêm túc và cẩn thận như vậy cô cũng yên tâm hơn rất nhiều vì ở TeenCare phụ huynh cũng đều cần như vậy." A: câu giả định |

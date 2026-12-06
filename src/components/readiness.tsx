@@ -8,7 +8,7 @@ export function ReadinessPanel({ rows, compact = false }: { rows: Readiness[]; c
     <div>
       <div className="flex items-center gap-3">
         <div className="h-2 flex-1 rounded-full bg-slate-100">
-          <div className="h-2 rounded-full bg-brand-gradient" style={{ width: `${(ready / rows.length) * 100}%` }} />
+          <div className="h-2 rounded-full bg-brand-500" style={{ width: `${(ready / rows.length) * 100}%` }} />
         </div>
         <span className="text-sm font-semibold tabular-nums">{ready}/{rows.length} đã đạt</span>
       </div>

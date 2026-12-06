@@ -13,7 +13,7 @@ The 5-day EC New telesales bootcamp as a learning platform, in Vietnamese. Built
 - **Scorecards**: every trainer-graded test (role-play #1, #2, graduation) is a row scorecard of observable behaviours (`TEST_ROWS`), so grading is consistent across trainers. Rows map to the nine competencies, which power the readiness panel on both the rep's and the trainer's pages.
 - **Lessons** (`/hoc-vien/bai-hoc/[day]`, `/trainer/giao-an/[day]`): Markdown from `content/lessons/`, with `{{illustration:<id>}}` markers rendered as SVG illustrations and a slides mode (`…/slides`) for presenting. Each task links to its section of the lesson.
 
-Brand: yellow→orange gradient (`--brand-gradient` in `globals.css`); Coach Mai uses teal so her nudges stand out.
+Brand: the TeenCare brand system (amber `#FFAC08` on cream `#FFFAEF`, Inter, pill CTA with the vertical `#FFBD39→#FFAC08` gradient, 24px cards, the original `logo.svg` and mascot from `public/brand/`). Tokens live in `src/app/globals.css`; lesson illustrations in `src/components/illustrations/` use the same palette.
 
 Curriculum, tests, scorecard, script and ramp rules live in `src/lib/curriculum.ts`. Coach rules are in `src/lib/coach.ts`. Personas are in `src/lib/personas.ts`.
 

@@ -68,6 +68,8 @@ Hôm nay ghép mọi đoạn đã thuộc thành một cuộc gọi trọn vẹn
 1. Xác nhận giá trị: "Chương trình và cách tiếp cận như vậy, mẹ đã thấy phù hợp chưa?" hoặc "Mẹ thấy chương trình có giúp con tiến gần hơn đến [mục tiêu mẹ vừa kể] không?"
 2. Tìm nỗi lo: "Cô hỏi nhỏ mẹ nhé, vì thường thì phụ nữ/phụ huynh chúng mình chưa ra được quyết định là vì một trong 3 thứ cốt lõi thôi," (hiệu quả, uy tín, tài chính) rồi "Thì thực tế là mình đang lo lắng điều gì trong 3 thứ trên?"
 
+{{illustration:closing-loops}}
+
 **5 câu chốt chung, đúng thứ tự:**
 
 | # | Câu chốt | Câu TeenCare dùng được |
